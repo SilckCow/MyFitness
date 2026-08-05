@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------------------
+# Personal health data — never commit.
+#
+# Every INPUT_* directory holds the owner's own exported health records.
+# The directories themselves are tracked (via .gitkeep) so the expected layout
+# stays visible; their contents are not. See README.md for the file formats.
+# ---------------------------------------------------------------------------
+INPUT_ACTIVITY/*
+!INPUT_ACTIVITY/.gitkeep
+INPUT_COMPOSITION/*
+!INPUT_COMPOSITION/.gitkeep
+INPUT_NUTRITION/*
+!INPUT_NUTRITION/.gitkeep
+INPUT_OBJECTIVE/*
+!INPUT_OBJECTIVE/.gitkeep
+INPUT_TRAINING/*
+!INPUT_TRAINING/.gitkeep
+
+# Personal profile (name, date of birth, goals).
+# Copy profile.example.md to profile.md and fill it in.
+profile.md
+profilo.md
+
+# ---------------------------------------------------------------------------
+# Generated output
+# ---------------------------------------------------------------------------
+output/
+MyFitnessApp/data.js
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# ---------------------------------------------------------------------------
+# Editors and OS artefacts
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+*.log
+
+# ---------------------------------------------------------------------------
+# Local scratch files
+# ---------------------------------------------------------------------------
+grafici+belli.txt
